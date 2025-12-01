@@ -1,0 +1,4 @@
+[core]
+    remote = defaultremote
+['remote "defaultremote"']
+    url = C:\Users\use\AppData\Local\Temp\dvc-data-versioning
