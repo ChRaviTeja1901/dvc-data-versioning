@@ -17,7 +17,8 @@ def load_data(file_path):
 def preprocess_data(data):
     data = data.select_dtypes(exclude=['object'])  # Keep only numerical columns
 
-    data = data[data['Length of Membership'] > 3]
+    data = data[data['Length of Membership'] > 1]  # Filter rows
+    data.drop(columns=['Avg. Session Length'], inplace=True)
     return data
 
 def save_data(data, file_path=None):
